@@ -12,7 +12,7 @@ App Android en Kotlin con Jetpack Compose (mayo de 2026) que se conecta por Blue
 - Arquitectura sencilla con `ViewModel` y repositorio.
 - El dispositivo que emite los datos no está en este repositorio.
 
-No he podido compilarla ni ejecutarla aquí: no tengo el SDK de Android en mi entorno de revisión. En particular, el cambio de las contraseñas a hash no está probado.
+GitHub Actions compila la app en cada cambio. El cambio de las contraseñas a hash no está probado en un móvil.
 
 ## Cómo probarla
 
@@ -38,7 +38,7 @@ An Android app in Kotlin with Jetpack Compose (May 2026) that connects over Blue
 - A simple architecture with a `ViewModel` and a repository.
 - The device that sends the data is not in this repository.
 
-I could not compile or run it here: I have no Android SDK in my review environment. In particular, the change to hashed passwords is untested.
+GitHub Actions builds the app on every change. The change to hashed passwords has not been tested on a phone.
 
 ## Trying it
 
